@@ -10,6 +10,7 @@ class Triangle:
         return ans
 
     def __lt__(self, other):
+        print('Triangle __lt__ called')
         if self.area() < other.area():
             return True
         else:
