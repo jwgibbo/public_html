@@ -8,7 +8,7 @@ def my_div(num, denom):
 def main():
     try:
         print('Entering try block')
-        result = my_div(10, 5)
+        result = my_div(10, 0)
         print('division successful')
         print(result)
         print(result*2)
